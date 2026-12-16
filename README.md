@@ -1,7 +1,7 @@
 # Hotel Reservation Analytics (SQL)
 
 ## Description
-SQL analysis of hotel reservation data for StayPoint hotels. The project covers booking demand, guest behavior, stay outcomes, and staff and room performance. Dataset provided by [Institute name] for training purposes (not shared in this repo).
+SQL analysis of hotel reservation data for StayPoint hotels. The project covers booking demand, guest behavior, stay outcomes, and staff and room performance. Dataset provided as part of training program(not shared in this repo).
 
 ## Business Objectives
 - Understand booking demand by hotel, channel and room type
