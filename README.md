@@ -43,4 +43,4 @@ JOINs, GROUP BY, aggregate functions, date functions, CTE, window function (RANK
 - Hotel_Reservation_Analytics-sql.sql: full SQL script (schema, exploration, analysis)
 
 ## Author
-Akhila Nallametti
+Akhila yadav
